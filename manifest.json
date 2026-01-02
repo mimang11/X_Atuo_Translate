@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "X Auto Translate (Grok)",
+  "version": "1.0.0",
+  "description": "自动使用 Grok 翻译 X.com 上的推文",
+  "permissions": ["cookies", "storage"],
+  "host_permissions": [
+    "https://*.x.com/*",
+    "https://*.twitter.com/*",
+    "https://api.x.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.x.com/*", "https://*.twitter.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "X Auto Translate"
+  }
+}

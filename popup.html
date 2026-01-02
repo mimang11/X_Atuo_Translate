@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 280px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #15202b;
+      color: #e7e9ea;
+    }
+    h1 {
+      font-size: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h1 svg { fill: rgb(29, 155, 240); }
+    .setting {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      color: #8b98a5;
+      margin-bottom: 6px;
+    }
+    select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #38444d;
+      border-radius: 8px;
+      background: #192734;
+      color: #e7e9ea;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    select:focus {
+      outline: none;
+      border-color: rgb(29, 155, 240);
+    }
+    .status {
+      margin-top: 12px;
+      padding: 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      text-align: center;
+      background: rgba(29, 155, 240, 0.1);
+      color: rgb(29, 155, 240);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .status.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <h1>
+    <svg width="20" height="20" viewBox="0 0 24 24">
+      <path d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0014.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/>
+    </svg>
+    X Auto Translate
+  </h1>
+  
+  <div class="setting">
+    <label>Target Language</label>
+    <select id="targetLang">
+      <option value="zh">中文 (Chinese)</option>
+      <option value="en">English</option>
+      <option value="ja">日本語 (Japanese)</option>
+      <option value="ko">한국어 (Korean)</option>
+      <option value="es">Español (Spanish)</option>
+      <option value="fr">Français (French)</option>
+      <option value="de">Deutsch (German)</option>
+      <option value="pt">Português (Portuguese)</option>
+      <option value="ru">Русский (Russian)</option>
+      <option value="ar">العربية (Arabic)</option>
+      <option value="hi">हिन्दी (Hindi)</option>
+      <option value="it">Italiano (Italian)</option>
+      <option value="nl">Nederlands (Dutch)</option>
+      <option value="pl">Polski (Polish)</option>
+      <option value="tr">Türkçe (Turkish)</option>
+      <option value="vi">Tiếng Việt (Vietnamese)</option>
+      <option value="th">ไทย (Thai)</option>
+      <option value="id">Bahasa Indonesia</option>
+    </select>
+  </div>
+  
+  <div class="status" id="status">Saved!</div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
